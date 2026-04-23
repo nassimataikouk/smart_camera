@@ -33,7 +33,7 @@ The tutorial will prompt you to create a virtual environment. Make sure you are 
 ```bash
 source ~/.profile
 workon cv
-```
+
 
 Next, navigate to the repository directory
 
